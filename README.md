@@ -13,5 +13,5 @@ Run the program and input your calculation in the format: `[number] [operator] [
 Example:
 ```text
 *** CALCULATOR ***
-2.5 + 4.2
+2.5+4.2
 2.5 + 4.2 = 6.7
